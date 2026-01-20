@@ -1,0 +1,49 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =========================
+# Virtual Environment
+# =========================
+venv/
+.env/
+
+# =========================
+# Data files (IMPORTANT)
+# =========================
+*.csv
+*.xlsx
+*.parquet
+
+# If you want to ignore only specific files instead:
+# btc_1m_data.csv
+# btc_features.csv
+
+# =========================
+# Model / Output files
+# =========================
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.ckpt
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
