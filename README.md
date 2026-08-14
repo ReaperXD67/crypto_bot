@@ -1,4 +1,8 @@
-# Bitcoin Hybrid Trading Research Bot
+<div align="center">
+
+![Bitcoin Hybrid Research Bot — animated project overview](./docs/assets/readme/crypto-bot-hero.svg)
+
+</div>
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776ab?logo=python&logoColor=white)](./main_bot.py)
 [![scikit-learn](https://img.shields.io/badge/model-scikit--learn-f7931e?logo=scikitlearn&logoColor=white)](./train_model.py)
